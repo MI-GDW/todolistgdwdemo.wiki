@@ -1,1 +1,1 @@
-Welcome to the todolistgdwdemo wiki!
+Die Todolist-Anwendung ermöglicht Nutzern noch nicht erledigte Tätigkeiten zu  erstellen, zu speichern und aufzulisten. Bearbeitete Tätigkeiten können als erledigt markiert und gelöscht werden. Nutzer können zudem eigene und Tätigkeiten von anderen kommentieren. 
