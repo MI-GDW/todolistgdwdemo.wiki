@@ -83,5 +83,14 @@
  }
 ]
 ```
+## PUT /users/{userId}/tasks/{id}
+### Request
+```javascript
+{
+"name": "schlafen",
+"open": false
+}
+```
+
 
 
