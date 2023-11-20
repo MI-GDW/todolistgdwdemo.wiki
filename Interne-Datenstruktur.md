@@ -50,7 +50,7 @@
 ```javascript
 {
 "id": "572da84a-c886-4cff-bc5d-fba2432c3e06",
-"name": "viet.nguyen@th-koeln.de",
+"name": "schlafen",
 "open": true,
 "createdAt": "Sun Nov 19 23:57:44 CET 2023"
 }
